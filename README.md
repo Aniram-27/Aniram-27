@@ -22,9 +22,10 @@ mis habilidades de programación y desarrollar soluciones
 
 ## Proyectos destacados
 
-### Proyecto 1 — task-manager-app
-Web full stack
-- Tecnologías: React, Typescript, Node, JavaScript, HTML y CSS
+### Proyecto 1 — ChatBot AI
+Chatbot que recoge los documentos que le pasas y contesta tus preguntas en base a la información.
+
+### Proyecto 2 — Web-Blasphemous
 
 ## Proyectos en los que he colaborado
 ### Running la Safor
